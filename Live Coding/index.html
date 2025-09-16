@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Coding</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-dark text-white">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <img src="/img/Prime-Video-Logo-PNG.png" class="logo-prime" alt="logo" />
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Store</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Channels</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Categories</a>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="#">Categories 1</a></li>
+            <li><a class="dropdown-item" href="#">Categories 2</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#">My Stuff</a></li>
+      </ul>
+      <div class="d-flex align-items-center">
+        <div id="searchBar" class="bg-dark p-3 d-none">
+          <div class="container d-flex">
+            <input type="text" class="form-control me-2" placeholder="Search..." id="searchInput"/>
+            <button class="btn btn-primary" id="closeSearch">Close</button>
+          </div>
+        </div>
+        <a href="#" class="nav-link text-white me-3" id="openSearch">
+          <i class="bi bi-search fs-5"></i>
+        </a>
+        <div class="dropdown">
+          <a class="d-flex align-items-center nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+            <i class="bi bi-person-circle fs-4 me-1"></i> Stefan...
+          </a>
+          <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+            <li><a class="dropdown-item" href="#">Profilo</a></li>
+            <li><a class="dropdown-item" href="#">Impostazioni</a></li>
+            <li><hr class="dropdown-divider" /></li>
+            <li><a class="dropdown-item" href="#">Logout</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CAROUSEL PRINCIPALE -->
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="div-img carousel-inner ">
+      <div class="carousel-item active background-img"></div>
+      <div class="carousel-item background-img-2"></div>
+      <div class="carousel-item background-img-3"></div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- PRIMO CAROUSEL -->
+  <div class="container mt-5">
+    <h3 class="mb-3">
+      <span class="text-prime text-primary">prime</span> Amazon Originals and Exclusives
+      <a href="#" class="text-see-more text-primary text-decoration-none ms-2">See more</a>
+    </h3>
+    <div id="carouselOriginals" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row g-3">
+            <div class="col-6 col-md-3"><img src="img/the-marvelous.jpg" class="movie-img" alt="The Marvelous Mrs Maisel"/></div>
+            <div class="col-6 col-md-3"><img src="img/carnival-row.jpg" class="movie-img" alt="Carnival Row"/></div>
+            <div class="col-6 col-md-3"><img src="img/tre-sorelle.jpg" class="movie-img" alt="Tre Sorelle"/></div>
+            <div class="col-6 col-md-3"><img src="img/il-visionario-mondo-di-louis-wain.jpg" class="movie-img" alt="Louis Wain"/></div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row g-3">
+            <div class="col-6 col-md-3"><img src="img/il-regno.jpg" class="movie-img" alt="Il regno"/></div>
+            <div class="col-6 col-md-3"><img src="img/good-omens.jpg" class="movie-img" alt="Good Omens"/></div>
+            <div class="col-6 col-md-3"><img src="img/1917-film.jpg" class="movie-img" alt="1917"/></div>
+            <div class="col-6 col-md-3"><img src="img/e-colpa-mia.jpg" class="movie-img" alt="É colpa mia"/></div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselOriginals" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselOriginals" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SECONDO CAROUSEL -->
+  <div class="div-carousel-2 container mt-5">
+    <h3 class="mb-3">
+      <span class="text-prime text-primary">prime</span> Popular movies
+      <a href="#" class="text-see-more text-primary text-decoration-none ms-2">See more</a>
+    </h3>
+    <div id="carouselPopular" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row g-3">
+            <div class="col-6 col-md-3"><img src="img/giovani-si-diventa.jpg" class="movie-img" alt="Giovani si diventa"/></div>
+            <div class="col-6 col-md-3"><img src="img/supereroi.jpg" class="movie-img" alt="Supereroi"/></div>
+            <div class="col-6 col-md-3"><img src="img/tender-bar.jpg" class="movie-img" alt="The Tender Bar"/></div>
+            <div class="col-6 col-md-3"><img src="img/rock-kasbah.jpg" class="movie-img" alt="Rock the Kasbah"/></div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row g-3">
+            <div class="col-6 col-md-3"><img src="img/come-un-gatto-in-tangenziale.jpg" class="movie-img" alt="Come un gatto in tangenziale"/></div>
+            <div class="col-6 col-md-3"><img src="img/boss-level.jpg" class="movie-img" alt="Boss level"/></div>
+            <div class="col-6 col-md-3"><img src="img/war-of-the-wordls.jpg" class="movie-img" alt="War of the wordls"/></div>
+            <div class="col-6 col-md-3"><img src="img/the-creator.jpg" class="movie-img" alt="The Creator"/></div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselPopular" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselPopular" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

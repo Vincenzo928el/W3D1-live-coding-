@@ -1,0 +1,104 @@
+body {
+  background-color: #0f171e;
+}
+
+.div-img .carousel-item{
+  height: 80vh;
+  border-bottom: 4px solid #222;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease;
+}
+
+.background-img { background-image: url("img/emma.jpg"); }
+.background-img-2 { background-image: url("img/boss-level.jpg"); }
+.background-img-3 { background-image: url("img/war-of-the-wordls.jpg"); }
+
+
+.logo-prime {
+  width: 8%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding-right: 10px;
+}
+
+.navbar .bi {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.navbar .bi:hover {
+  transform: scale(1.1);
+}
+
+.movie-img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.carousel-item img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.carousel-item img:hover {
+  transform: scale(1.05);
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-image: none; 
+  width: 3rem;
+  height: 3rem;
+}
+
+.carousel-control-prev-icon::after {
+  content: '‹';
+  font-size: 3rem;
+  color: white;
+}
+
+.carousel-control-next-icon::after {
+  content: '›';
+  font-size: 3rem;
+  color: white;
+}
+
+.text-prime {
+  font-weight: 700;
+}
+
+.text-see-more {
+  font-size: 15px;
+}
+
+.div-carousel-2 {
+  margin-bottom: 50px;
+}
+
+#searchBar .container {
+  max-width: 800px;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+#heroCarousel img {
+  height: 500px;
+  object-fit: cover;
+}
+
+#heroCarousel .carousel-item img:hover {
+  transform: none !important;
+  cursor: default !important;
+}
+
+.hero-img {
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
